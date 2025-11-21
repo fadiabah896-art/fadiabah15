@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* SECTION HEADER */
+.header{
+    min-height: 300px;
+    width: 100%;
+    background-image: url(5image\ for\ site.png);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: 900;
+    font-size: 60px; /* 100px trop grand pour Android */
+}
+
+/* SECTION JAUNE */
+.fire{
+    background-color: rgb(255, 183, 0);
+    width: 100%;
+    padding: 20px;
+    position: relative;
+}
+
+/* TITRE */
+.title{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(2, 3, 48);
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+}
+
+.title:hover{
+    color: aliceblue;
+    font-size: 45px;
+    font-weight: 900;
+}
+
+/* DESCRIPTION */
+.desc{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.5;
+}
+
+/* LISTE GÉNÉRALE */
+.livres ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* LIGNES D'IMAGES */
+.number1, .number3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.number2{
+    display: flex;
+    justify-content: center;
+}
+
+/* IMAGES RESPONSIVE */
+.resp{
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+}
+
+.resp-video{
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+/* PETITS ÉCRANS (ANDROID, IPHONE…) */
+@media (max-width: 600px){
+
+    .header{
+        font-size: 40px;
+        text-align: left;
+    }
+
+    .title{
+        font-size: 30px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .resp{
+        max-width: 120px;
+    }
+
+    .resp-video{
+        max-width: 100%;
+    }
+}
+
